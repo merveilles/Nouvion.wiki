@@ -15,6 +15,7 @@
 * Write descriptions or narrative
 * Boat upgrades
 * Name your bot
+* pimp your boat (e.g. add textual description to parts of boat)
 * Display visible other players boats in the visible area of your boat
 * Boats fight
 * Sharing boat
