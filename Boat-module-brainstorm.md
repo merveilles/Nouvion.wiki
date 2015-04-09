@@ -20,3 +20,4 @@
 * Sharing boat
 * magic boat
 * docks
+* stranded islanders that speak based on markov generated output?
